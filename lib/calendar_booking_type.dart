@@ -1,0 +1,1 @@
+enum CalendarBookingType { forenoon, afternoon, fullTime, none }

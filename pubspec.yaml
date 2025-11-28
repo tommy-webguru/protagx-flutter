@@ -1,0 +1,83 @@
+name: vhp
+description: Booking and negotiation platform.
+publish_to: 'none' # Remove this line to publish to pub.dev
+
+version: 2.0.0+5
+
+environment:
+  sdk: '>=3.8.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Localization
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+
+  # State Management
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+  provider: ^6.1.5
+
+  # Mapping & Geolocation
+  flutter_map: ^8.2.1
+  latlong2: ^0.9.1
+  flutter_map_cache: ^2.0.0+1
+  xml: ^6.5.0
+  path_drawing: ^1.0.1
+  
+  # Networking & Parsing
+  http: ^1.4.0
+  http_parser: ^4.1.2
+  oidc: ^0.12.1+2
+  oidc_default_store: ^0.4.0+3
+  path_provider: ^2.1.5
+
+  # storage
+  shared_preferences: ^2.5.3
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Utilities
+  uuid: ^4.5.1
+  sprintf: ^7.0.0
+  path: ^1.9.1
+  package_info_plus: ^8.3.0
+  app_links: ^6.4.0
+
+  # File & Image Handling
+  image: ^4.5.4
+  flutter_image_compress: ^2.4.0
+  file_picker: ^10.2.0
+  model_viewer_plus: ^1.9.3
+
+  # UI & Display
+  flutter_html: ^3.0.0
+  flutter_svg: ^2.2.0
+  url_launcher: ^6.3.2
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/data/
+    - assets/3d/
+    - assets/fonts/
+    - assets/svg/
+
+  fonts:
+    - family: Berlin Type
+      fonts:
+        - asset: assets/fonts/BerlinType-Bold.otf
+          weight: 700
+        - asset: assets/fonts/BerlinType-Regular.otf
+          weight: 400

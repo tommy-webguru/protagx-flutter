@@ -1,0 +1,1 @@
+enum EventType { none, market, culture, info }

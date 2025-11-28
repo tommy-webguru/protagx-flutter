@@ -1,0 +1,1 @@
+enum Category { none, Pflicht, Auswahl, Zusatz, Service, Summary, Hidden}

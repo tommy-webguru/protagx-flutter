@@ -1,0 +1,1 @@
+enum OverlayScreen { none, help, calendar, location, booking, summary, finished }

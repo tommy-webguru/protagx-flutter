@@ -1,0 +1,1 @@
+enum Package { none, S, M, L, X }

@@ -1,0 +1,1 @@
+enum MarketType {none, Flohmarkt, Kunstmarkt, Wochenmarkt}

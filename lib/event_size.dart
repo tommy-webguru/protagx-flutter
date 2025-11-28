@@ -1,0 +1,1 @@
+enum EventSize { none, small, medium, large }
